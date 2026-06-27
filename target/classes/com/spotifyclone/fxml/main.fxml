@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.spotifyclone.controller.MainController"
+            styleClass="main-root">
+
+    <!-- მარცხენა sidebar -->
+    <left>
+        <VBox spacing="8" styleClass="sidebar" prefWidth="220">
+            <padding>
+                <Insets top="24" bottom="24" left="20" right="20"/>
+            </padding>
+
+            <Label text="🎧 Spotify Clone" styleClass="sidebar-logo"/>
+
+            <Region prefHeight="20"/>
+
+            <Button text="🏠  მთავარი" onAction="#showAllSongs" styleClass="sidebar-button" maxWidth="Infinity"/>
+            <Button text="❤  მოწონებული სიმღერები" onAction="#showLikedSongs" styleClass="sidebar-button" maxWidth="Infinity"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <VBox styleClass="user-card" spacing="4">
+                <Label fx:id="usernameLabel" styleClass="user-name-label"/>
+                <Label fx:id="planLabel" styleClass="user-plan-label"/>
+                <Button fx:id="premiumButton" text="⭐ Premium-ის შეძენა" onAction="#openPremiumScreen"
+                        styleClass="premium-button" maxWidth="Infinity"/>
+                <Button text="გასვლა" onAction="#handleLogout" styleClass="logout-button" maxWidth="Infinity"/>
+            </VBox>
+        </VBox>
+    </left>
+
+    <!-- ცენტრალური ნაწილი: სიმღერების სია -->
+    <center>
+        <VBox styleClass="content-area" spacing="12">
+            <padding>
+                <Insets top="24" bottom="12" left="28" right="28"/>
+            </padding>
+
+            <Label fx:id="sectionTitleLabel" text="ყველა სიმღერა" styleClass="section-title"/>
+            <Label fx:id="skipInfoLabel" styleClass="skip-info-label" wrapText="true"/>
+
+            <ListView fx:id="songListView" styleClass="song-list" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </center>
+
+    <!-- ქვედა player bar -->
+    <bottom>
+        <VBox styleClass="player-bar">
+            <ProgressBar fx:id="trackProgressBar" prefWidth="Infinity" maxWidth="Infinity" styleClass="track-progress"/>
+
+            <HBox alignment="CENTER_LEFT" spacing="16" styleClass="player-bar-content">
+                <padding>
+                    <Insets top="10" bottom="10" left="20" right="20"/>
+                </padding>
+
+                <!-- მიმდინარე ტრეკის ინფო -->
+                <HBox alignment="CENTER_LEFT" spacing="12" prefWidth="280" minWidth="280">
+                    <ImageView fx:id="currentCoverImage" fitWidth="52" fitHeight="52" styleClass="player-cover"/>
+                    <VBox spacing="2">
+                        <Label fx:id="currentTitleLabel" text="არაფერი უკრავს" styleClass="player-track-title"/>
+                        <Label fx:id="currentArtistLabel" text="—" styleClass="player-track-artist"/>
+                    </VBox>
+                    <ToggleButton fx:id="likeButton" text="♡" onAction="#handleLikeToggle" styleClass="like-toggle-button"/>
+                </HBox>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <!-- კონტროლის ღილაკები -->
+                <VBox alignment="CENTER" spacing="4">
+                    <HBox alignment="CENTER" spacing="18">
+                        <Button fx:id="prevButton" text="⏮" onAction="#handlePrevious" styleClass="control-button"/>
+                        <Button fx:id="playPauseButton" text="▶" onAction="#handlePlayPause" styleClass="play-button"/>
+                        <Button fx:id="nextButton" text="⏭" onAction="#handleNext" styleClass="control-button"/>
+                    </HBox>
+                    <HBox alignment="CENTER" spacing="8">
+                        <Label fx:id="currentTimeLabel" text="0:00" styleClass="time-label"/>
+                        <Label fx:id="totalTimeLabel" text="0:00" styleClass="time-label"/>
+                    </HBox>
+                </VBox>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <!-- ხმის რეგულირება -->
+                <HBox alignment="CENTER_RIGHT" spacing="8" prefWidth="180" minWidth="180">
+                    <Label text="🔊" styleClass="volume-icon"/>
+                    <Slider fx:id="volumeSlider" min="0" max="1" value="0.6" prefWidth="120"/>
+                </HBox>
+            </HBox>
+        </VBox>
+    </bottom>
+
+</BorderPane>

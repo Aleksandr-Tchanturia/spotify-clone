@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<HBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      alignment="CENTER_LEFT" spacing="14" styleClass="song-row">
+    <padding>
+        <Insets top="8" bottom="8" left="10" right="14"/>
+    </padding>
+
+    <ImageView fx:id="coverImageView" fitWidth="46" fitHeight="46" styleClass="song-row-cover"/>
+
+    <VBox spacing="2" HBox.hgrow="ALWAYS">
+        <Label fx:id="titleLabel" styleClass="song-row-title"/>
+        <Label fx:id="artistLabel" styleClass="song-row-artist"/>
+    </VBox>
+
+    <Region HBox.hgrow="ALWAYS"/>
+
+    <Label fx:id="durationLabel" styleClass="song-row-duration"/>
+
+    <Button fx:id="likeButton" text="♡" styleClass="song-row-like-button"/>
+
+    <Button fx:id="playButton" text="▶" styleClass="song-row-play-button"/>
+
+</HBox>

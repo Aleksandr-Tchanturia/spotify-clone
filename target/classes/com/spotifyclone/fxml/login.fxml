@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.spotifyclone.controller.LoginController"
+           styleClass="auth-root">
+
+    <VBox alignment="CENTER" spacing="18" maxWidth="380" styleClass="auth-card">
+        <padding>
+            <Insets top="40" bottom="40" left="40" right="40"/>
+        </padding>
+
+        <Label text="🎧" styleClass="auth-logo"/>
+        <Label text="Spotify Clone" styleClass="auth-title"/>
+        <Label text="გაიარეთ ავტორიზაცია, რომ მოუსმინოთ მუსიკას" styleClass="auth-subtitle"/>
+
+        <VBox spacing="6">
+            <Label text="მომხმარებლის სახელი ან ელ-ფოსტა" styleClass="field-label"/>
+            <TextField fx:id="usernameField" promptText="მაგ: johndoe" styleClass="auth-field"/>
+        </VBox>
+
+        <VBox spacing="6">
+            <Label text="პაროლი" styleClass="field-label"/>
+            <PasswordField fx:id="passwordField" promptText="••••••••" styleClass="auth-field"/>
+        </VBox>
+
+        <Label fx:id="errorLabel" styleClass="error-label" wrapText="true" managed="false" visible="false"/>
+
+        <Button text="შესვლა" onAction="#handleLogin" styleClass="primary-button" maxWidth="Infinity"/>
+
+        <Hyperlink text="არ გაქვთ ანგარიში? დარეგისტრირდით" onAction="#goToRegister" styleClass="auth-link"/>
+    </VBox>
+
+</StackPane>

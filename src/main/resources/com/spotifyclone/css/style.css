@@ -1,0 +1,320 @@
+/* === ფერთა პალიტრა === */
+.auth-root, .main-root {
+    -fx-background-color: #0d0d0d;
+}
+
+/* === Auth (login/register/premium) === */
+.auth-card {
+    -fx-background-color: #181818;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 30, 0.2, 0, 8);
+}
+
+.auth-logo {
+    -fx-font-size: 42px;
+}
+
+.auth-title {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.auth-subtitle {
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 13px;
+    -fx-text-alignment: center;
+}
+
+.field-label {
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.auth-field {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #777777;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #3a3a3a;
+    -fx-padding: 10 12;
+    -fx-font-size: 13px;
+}
+
+.auth-field:focused {
+    -fx-border-color: #1db954;
+}
+
+.primary-button {
+    -fx-background-color: #1db954;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 24;
+    -fx-padding: 12 0;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1ed760;
+}
+
+.auth-link {
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 12px;
+}
+
+.auth-link:visited {
+    -fx-text-fill: #b3b3b3;
+}
+
+.error-label {
+    -fx-text-fill: #f15e6c;
+    -fx-font-size: 12px;
+    -fx-text-alignment: center;
+    -fx-wrap-text: true;
+}
+
+/* === Premium screen extras === */
+.premium-box {
+    -fx-background-color: #222222;
+    -fx-background-radius: 10;
+    -fx-padding: 18;
+}
+
+.premium-feature {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 13px;
+}
+
+.premium-price {
+    -fx-text-fill: #1db954;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 0 0 0;
+}
+
+/* === Sidebar === */
+.sidebar {
+    -fx-background-color: #000000;
+}
+
+.sidebar-logo {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8 4;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover {
+    -fx-text-fill: white;
+}
+
+.user-card {
+    -fx-background-color: #181818;
+    -fx-background-radius: 8;
+    -fx-padding: 14;
+}
+
+.user-name-label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.user-plan-label {
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 11px;
+}
+
+.premium-button {
+    -fx-background-color: #1db954;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-font-size: 11px;
+    -fx-background-radius: 16;
+    -fx-padding: 8 0;
+    -fx-cursor: hand;
+}
+
+.logout-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 11px;
+    -fx-border-color: #555555;
+    -fx-border-radius: 16;
+    -fx-background-radius: 16;
+    -fx-padding: 6 0;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-text-fill: white;
+    -fx-border-color: white;
+}
+
+/* === ცენტრალური ნაწილი === */
+.content-area {
+    -fx-background-color: #121212;
+}
+
+.section-title {
+    -fx-text-fill: white;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.skip-info-label {
+    -fx-text-fill: #1db954;
+    -fx-font-size: 12px;
+}
+
+.song-list {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+
+.song-list .scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.song-list-cell, .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 2 0;
+}
+
+.song-list .list-cell:filled:hover {
+    -fx-background-color: #1f1f1f;
+    -fx-background-radius: 6;
+}
+
+.song-list .list-cell:filled:selected {
+    -fx-background-color: #262626;
+    -fx-background-radius: 6;
+}
+
+.song-row-title {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.song-row-artist {
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 12px;
+}
+
+.song-row-duration {
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 12px;
+}
+
+.song-row-cover {
+    -fx-background-radius: 4;
+}
+
+.song-row-like-button, .song-row-play-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+    -fx-padding: 4 8;
+}
+
+.song-row-like-button:hover, .song-row-play-button:hover {
+    -fx-text-fill: #1db954;
+}
+
+.song-row-like-button.liked {
+    -fx-text-fill: #1db954;
+}
+
+/* === Player bar === */
+.player-bar {
+    -fx-background-color: #181818;
+    -fx-border-color: #282828 transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+}
+
+.track-progress {
+    -fx-accent: #1db954;
+    -fx-pref-height: 3px;
+}
+
+.track-progress .bar {
+    -fx-padding: 1.5px;
+}
+
+.player-track-title {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.player-track-artist {
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 11px;
+}
+
+.player-cover {
+    -fx-background-radius: 4;
+}
+
+.like-toggle-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+}
+
+.like-toggle-button:selected {
+    -fx-text-fill: #1db954;
+}
+
+.control-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+}
+
+.control-button:hover {
+    -fx-text-fill: white;
+}
+
+.play-button {
+    -fx-background-color: white;
+    -fx-background-radius: 50%;
+    -fx-min-width: 34px;
+    -fx-min-height: 34px;
+    -fx-max-width: 34px;
+    -fx-max-height: 34px;
+    -fx-font-size: 13px;
+    -fx-text-fill: black;
+    -fx-cursor: hand;
+}
+
+.play-button:hover {
+    -fx-background-color: #f0f0f0;
+}
+
+.time-label {
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 10px;
+}
+
+.volume-icon {
+    -fx-text-fill: #b3b3b3;
+    -fx-font-size: 13px;
+}

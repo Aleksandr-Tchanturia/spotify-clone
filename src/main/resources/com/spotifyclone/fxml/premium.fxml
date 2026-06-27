@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.spotifyclone.controller.PremiumController"
+           styleClass="auth-root">
+
+    <VBox alignment="CENTER" spacing="16" maxWidth="420" styleClass="auth-card">
+        <padding>
+            <Insets top="40" bottom="40" left="44" right="44"/>
+        </padding>
+
+        <Label text="⭐" styleClass="auth-logo"/>
+        <Label text="Premium-ზე გადასვლა" styleClass="auth-title"/>
+        <Label text="მოისმინეთ მუსიკა შეუზღუდავად — skip ლიმიტის გარეშე" styleClass="auth-subtitle" wrapText="true"/>
+
+        <VBox styleClass="premium-box" spacing="10">
+            <Label text="✓ შეუზღუდავი skip" styleClass="premium-feature"/>
+            <Label text="✓ რეკლამის გარეშე" styleClass="premium-feature"/>
+            <Label text="✓ მაღალი ხარისხის აუდიო" styleClass="premium-feature"/>
+            <Label text="$9.99 / თვეში" styleClass="premium-price"/>
+        </VBox>
+
+        <Label fx:id="statusLabel" styleClass="error-label" wrapText="true" managed="false" visible="false"/>
+
+        <Button fx:id="purchaseButton" text="შეძენა (დემო)" onAction="#handlePurchase" styleClass="primary-button" maxWidth="Infinity"/>
+
+        <Hyperlink text="← უკან მთავარზე დაბრუნება" onAction="#goBack" styleClass="auth-link"/>
+    </VBox>
+
+</StackPane>
